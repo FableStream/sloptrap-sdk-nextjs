@@ -1,0 +1,31 @@
+{
+  "name": "@sloptrap/nextjs",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "SlopTrap Next.js SDK \u2014 SSR-safe SlopTrap rules panel, badges, and attribution integration",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FableStream/sloptrap-sdk-nextjs.git"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@sloptrap/sdk": "^2.0.0"
+  },
+  "peerDependencies": {
+    "next": ">=14.0.0",
+    "react": ">=18.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
